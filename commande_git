@@ -1,0 +1,6 @@
+Action,Commande Terminal
+Lister les branches,git branch
+Créer et basculer,git checkout -b nom-de-branche
+Changer de branche,git checkout nom-de-branche
+Fusionner dans la branche active,git merge nom-de-branche
+Supprimer une branche,git branch -d nom-de-branche
